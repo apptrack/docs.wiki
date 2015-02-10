@@ -1,4 +1,4 @@
-#Apptrack: Asynchronous, private application tracking
+# Apptrack: Your business compass
 
 **Actions speak louder than traffic**. Knowing the entry & exit points and even tracking the user flow only provides a partial image. To really understand how users use an application we need to know what actions they performed. 
 
@@ -12,6 +12,7 @@ Apptrack is based on [open source software](http://github.com/makesites/apptrack
 * Flexible meta data schema
 
 
-### Apptrack: Your business compass
+### Apptrack: Asynchronous, private application tracking
+
 
 Please be patient as we compile the documentation. In the meantime feel free to look through the [open source SDKs](http://github.com/apptrack) we're developing for the service.
