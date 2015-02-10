@@ -6,9 +6,9 @@ Apptrack is based on [open source software](http://github.com/makesites/apptrack
 
 ## Features
 
-* Async synchronization using the javascript lib
+* Async synchronization using the client javascript lib
 * Emphasis on privacy in delivering and storing data 
-* Use a variate of DB stores
+* Use a variety of DB stores
 * Flexible meta data schema
 
 
