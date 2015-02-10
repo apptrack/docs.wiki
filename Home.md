@@ -1,4 +1,4 @@
-Apptrack - Asynchronous, private application tracking
+#Apptrack: Asynchronous, private application tracking
 
 **Actions speak louder than traffic**. Knowing the entry & exit points and even tracking the user flow only provides a partial image. To really understand how users use an application we need to know what actions they performed. 
 
