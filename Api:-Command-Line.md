@@ -1,6 +1,6 @@
 ### Command Line
 
-> NOTE: CLI access is still not abailable to the public
+> !!! NOTE: CLI access is still not abailable to the public !!!
 
 The command-line interface (CLI) is a bash executable that works on Unix-like computers (Linux, Mac OS X). 
 
