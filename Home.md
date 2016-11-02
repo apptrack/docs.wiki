@@ -16,3 +16,5 @@ Apptrack is based on [open source software](http://github.com/makesites/apptrack
 
 
 Please be patient as we compile the documentation. In the meantime feel free to look through the [open source SDKs](http://github.com/apptrack) we're developing for the service.
+
+Are you a developer looking for the API manual? [Click here](./api)
